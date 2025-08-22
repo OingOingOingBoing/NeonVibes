@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Vibes</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background: linear-gradient(45deg, #0a0f2c, #131b42);
+      color: #d4fefe;
+      margin: 0;
+      padding: 0;
+      animation: bg-animation 10s infinite alternate;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    @keyframes bg-animation {
+      0% { background: linear-gradient(45deg, #0a0f2c, #131b42); }
+      100% { background: linear-gradient(45deg, #111633, #3a3a5e); }
+    }
+
+    header {
+      background-color: #111633;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 0 15px #00f7ff;
+      z-index: 2;
+      position: relative;
+    }
+
+    header h1 {
+      color: #00f7ff;
+      font-size: 3rem;
+      margin: 0;
+      text-shadow: 0 0 10px #00f7ff;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    .container {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      z-index: 2;
+      position: relative;
+    }
+
+    .track {
+      background: #131b42;
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px #00ffe0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .track:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #00ffe0;
+    }
+
+    .music-title {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #00f7ff;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 10px #00f7ff;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    .menu {
+      position: fixed;
+      top: 0;
+      right: 0;
+      background: #111633;
+      padding: 1rem;
+      box-shadow: 0 0 10px #00f7ff;
+      border-radius: 8px;
+      z-index: 3;
+    }
+
+    .menu button {
+      background: #00f7ff;
+      border: none;
+      padding: 10px;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      box-shadow: 0 0 10px #00f7ff;
+    }
+
+    .menu button:hover {
+      background: #00ffe0;
+      box-shadow: 0 0 15px #00ffe0;
+    }
+
+    #equalizer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 150px;
+      z-index: 1;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="equalizer"></canvas>
+
+  <header>
+    <h1>🎧 Neon Vibes</h1>
+  </header>
+
+  <div class="menu">
+    <button onclick="document.getElementById('soundcloud').scrollIntoView()">SoundCloud</button>
+    <button onclick="document.getElementById('favorite').scrollIntoView()">Favorites</button>
+  </div>
+
+  <div class="container">
+    <div class="music-title" id="soundcloud">
+      SoundCloud Tracks
+    </div>
+
+    <!-- موزیک‌ اول -->
+    <div class="track">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2069344868&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/h1m1-ai" target="_blank" style="color: #cccccc;">H1M1</a> ·
+        <a href="https://soundcloud.com/h1m1-ai/lightning-in-my-veins-5" target="_blank" style="color: #cccccc;">Lightning in My Veins</a>
+      </div>
+    </div>
+
+    <!-- موزیک دوم -->
+    <div class="track" id="favorite">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1896898302&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/fallinginreverseofficial" target="_blank" style="color: #cccccc;">Falling In Reverse</a> ·
+        <a href="https://soundcloud.com/fallinginreverseofficial/falling-in-reverse-trigger" target="_blank" style="color: #cccccc;">Trigger Warning</a>
+      </div>
+    </div>
+
+    <!-- موزیک سوم -->
+    <div class="track">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1952081739&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/theprettywild" target="_blank" style="color: #cccccc;">The Pretty Wild</a> ·
+        <a href="https://soundcloud.com/theprettywild/sleepwalker" target="_blank" style="color: #cccccc;">sLeepwALkeR</a>
+      </div>
+    </div>
+
+    <!-- موزیک چهارم -->
+    <div class="track">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1952023755&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/theprettywild" target="_blank" style="color: #cccccc;">The Pretty Wild</a> ·
+        <a href="https://soundcloud.com/theprettywild/vessuel-singular-ty" target="_blank" style="color: #cccccc;">vessüL (SiNGULAR!TY)</a>
+      </div>
+    </div>
+
+    <!-- موزیک پنجم -->
+    <div class="track">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1896896031&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/fallinginreverseofficial" target="_blank" style="color: #cccccc;">Falling In Reverse</a> ·
+        <a href="https://soundcloud.com/fallinginreverseofficial/falling-in-reverse-prequel" target="_blank" style="color: #cccccc;">Prequel</a>
+      </div>
+    </div>
+
+    <!-- موزیک ششم -->
+    <div class="track">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1433376355&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/fallinginreverseofficial" target="_blank" style="color: #cccccc;">Falling In Reverse</a> ·
+        <a href="https://soundcloud.com/fallinginreverseofficial/sets/the-voices-in-my-head-6" target="_blank" style="color: #cccccc;">Voices In My Head</a>
+      </div>
+    </div>
+
+    <!-- موزیک هفتم (جدید) -->
+    <div class="track">
+      <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1863419076&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <div style="font-size: 10px; color: #cccccc;">
+        <a href="https://soundcloud.com/fallinginreverseofficial" target="_blank" style="color: #cccccc;">Falling In Reverse</a> ·
+        <a href="https://soundcloud.com/fallinginreverseofficial/sets/popular-monster-3" target="_blank" style="color: #cccccc;">Popular Monster</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html> 
